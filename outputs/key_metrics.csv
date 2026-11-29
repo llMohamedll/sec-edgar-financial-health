@@ -1,0 +1,15 @@
+metric,value,definition
+companies,5,"WMT, TGT, COST, KR, DG"
+fiscal_years_covered,11,distinct fiscal years in the panel
+first_fiscal_year,2016,earliest year in the panel
+last_fiscal_year,2026,latest year in the panel
+strongest_company,DG,most metric wins in the latest year
+strongest_wins,3,metric wins out of five ranked metrics; ties count for both companies
+highest_net_margin,DG,latest-year net margin leader
+highest_net_margin_pct,3.54,latest-year value
+fastest_revenue_cagr,COST,"revenue CAGR leader; span is each company's full panel, 9-10 years"
+fastest_revenue_cagr_pct,9.83,annualised revenue growth over that span
+lowest_debt_to_equity,COST,lowest liabilities/equity
+lowest_debt_to_equity_value,1.49,its ratio
+highest_current_ratio,DG,liquidity leader
+highest_current_ratio_value,1.13,its current ratio
